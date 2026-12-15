@@ -7,17 +7,25 @@
 
 </div>
 
+<p align="center">
+    <a href="https://phatdatdev-portfolio.vercel.app/">
+        <img src="https://img.shields.io/badge/Portfolio-phatdatdev--portfolio.vercel.app-E8461E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+</p>
+
 # About me! 👋⛏
 
-🔥 Like many other young people, is an enthusiastic person who loves to learn new things to learn, self-study and self-improvement.
+I'm **Nguyễn Tấn Phát Đạt (Datz)**, a Fullstack Developer / Software Engineer based in Ho Chi Minh City.
 
-⚡️ A person who is able to withstand pressure, good time management, knows how to prioritize important work assigned.
+🚀 4+ years building software products across Mobile, Backend and Full-stack: Booking, ERP, MES, IoT, Payment systems and AI-powered apps.
 
-🤝 Is a reliable friend, good communicator, and ready to help/share accumulated knowledge to teammates in any situation.
+🧩 Strongest at requirements analysis, system architecture and solving hard technical problems; owning the work end to end from design and development to deployment and operations.
 
-👀 Always look at things in a positive light, always move forward, and always improve your skills to become the best.
+🌱 Currently building and running my own product, [Reading In Levels](https://readinginlevels.com/), end to end, using AI / coding agents to ship faster and raise software quality.
 
-💪 The goal in the next 5 years will be to become the key member, mainstay of the company. Create high value to contribute to society
+🎯 Goal: become a Solution Architect.
+
+👉 See all my projects, demos and work experience at **[phatdatdev-portfolio.vercel.app](https://phatdatdev-portfolio.vercel.app/)**
 
 ### My Hobbies
 
@@ -26,12 +34,21 @@
 
 ### More info
 
-I'm an ordinary and simple person who studied at [_Cao Thang Technical College_](https://caothang.edu.vn/).
+I studied at [_Cao Thang Technical College_](https://caothang.edu.vn/).
 
-# 🎯 Main Focus
+# ⭐ Featured work
 
-I am currently focusing on Mobile Development.
-But in the future I want to do fullstack to find the intersection of creativity 🍀
+| Project | What it is |
+| --- | --- |
+| [Reading In Levels](https://readinginlevels.com/) | A language-learning platform I build and run solo: Web + App + API, an AI content pipeline, payments and automated video. |
+| [Memorial Space](https://apps.apple.com/us/app/mem-space/id6749286972) | Digital memorial app: I built the whole mobile side alone and shipped it on iOS & Android with payments. |
+| ExpertERP Web & MES System | Built the core of a Blazor ERP web app and an MES system with an in-house PLC gateway. |
+| Saigon Waterbus · WaterGo | River bus ticketing: Customer + Staff apps with 4 payment gateways. |
+| [News In Levels](https://www.newsinlevels.com/) | English-learning app with 1M+ downloads: improved UI/UX, security and core features, added AI. |
+| [PLCExtension](https://www.nuget.org/packages/PLCExtension) | .NET library that maps PLC data to C# objects, 3,300+ downloads on NuGet. |
+| [mattermost_flutter](https://github.com/phatdat-dev/mattermost_flutter) | Flutter SDK covering the whole Mattermost API + realtime WebSocket. |
+
+➡️ More projects, videos and details: **[Portfolio](https://phatdatdev-portfolio.vercel.app/)**
 
 # 🌀 Skills
 
@@ -55,12 +72,18 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Frameworks or Library
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B?style=for-the-badge&logo=Flutter&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-purple?style=for-the-badge&logo=Odoo&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![FireBase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Jquery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
@@ -84,6 +107,11 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
 # 📨 Contact me at
 
 <p align="center">
+    <a href="https://phatdatdev-portfolio.vercel.app/"><b>🌐 Portfolio</b></a> ·
+    <a href="https://gravatar.com/phatdatdev"><b>Gravatar</b></a>
+</p>
+
+<p align="center">
     <a href="mailto:phatdat.dev@gmail.com">
         <img src="https://www.svgrepo.com/show/349379/gmail-old.svg" alt="ContactByEmail" height="32" width="32">
     </a>
@@ -95,9 +123,6 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
     </a>
     <a href="https://www.linkedin.com/in/phatdat-dev/">
         <img src="https://www.svgrepo.com/show/75820/linkedin.svg" alt="ContactByLinkedin" height="32" width="32">
-    </a>
-    <a href="https://join.skype.com/invite/u9GzZvmTAbSR">
-        <img src="https://www.svgrepo.com/show/28718/skype.svg" alt="ContactBySkype" height="32" width="32">
     </a>
     <a href="https://www.youtube.com/@sonySam.wwww3q">
         <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png" alt="ContactByYoutube" height="32" width="40">
