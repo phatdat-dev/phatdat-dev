@@ -25,8 +25,6 @@ I'm **Nguyễn Tấn Phát Đạt (Datz)**, a Fullstack Developer / Software Eng
 
 🎯 Goal: become a Solution Architect.
 
-👉 See all my projects, demos and work experience at **[phatdatdev-portfolio.vercel.app](https://phatdatdev-portfolio.vercel.app/)**
-
 ### My Hobbies
 
 - Anime/Manga/LightNovel 🚀📚📒
@@ -38,17 +36,15 @@ I studied at [_Cao Thang Technical College_](https://caothang.edu.vn/).
 
 # ⭐ Featured work
 
-| Project | What it is |
-| --- | --- |
-| [Reading In Levels](https://readinginlevels.com/) | A language-learning platform I build and run solo: Web + App + API, an AI content pipeline, payments and automated video. |
-| [Memorial Space](https://apps.apple.com/us/app/mem-space/id6749286972) | Digital memorial app: I built the whole mobile side alone and shipped it on iOS & Android with payments. |
-| ExpertERP Web & MES System | Built the core of a Blazor ERP web app and an MES system with an in-house PLC gateway. |
-| Saigon Waterbus · WaterGo | River bus ticketing: Customer + Staff apps with 4 payment gateways. |
-| [News In Levels](https://www.newsinlevels.com/) | English-learning app with 1M+ downloads: improved UI/UX, security and core features, added AI. |
-| [PLCExtension](https://www.nuget.org/packages/PLCExtension) | .NET library that maps PLC data to C# objects, 3,300+ downloads on NuGet. |
-| [mattermost_flutter](https://github.com/phatdat-dev/mattermost_flutter) | Flutter SDK covering the whole Mattermost API + realtime WebSocket. |
-
-➡️ More projects, videos and details: **[Portfolio](https://phatdatdev-portfolio.vercel.app/)**
+| Project                                                                 | What it is                                                                                                                |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [Reading In Levels](https://readinginlevels.com/)                       | A language-learning platform I build and run solo: Web + App + API, an AI content pipeline, payments and automated video. |
+| [Memorial Space](https://apps.apple.com/us/app/mem-space/id6749286972)  | Digital memorial app: I built the whole mobile side alone and shipped it on iOS & Android with payments.                  |
+| [ExpertERP Web & MES System](https://demo.experterp.vn/)                | Built the core of a Blazor ERP web app and an MES system with an in-house PLC gateway.                                    |
+| [Saigon Waterbus · WaterGo](https://saigonwaterbus.com/)                | River bus ticketing: Customer + Staff apps with 4 payment gateways.                                                       |
+| [News In Levels](https://www.newsinlevels.com/)                         | English-learning app with 1M+ downloads: improved UI/UX, security and core features, added AI.                            |
+| [PLCExtension](https://www.nuget.org/packages/PLCExtension)             | .NET library that maps PLC data to C# objects, 3,300+ downloads on NuGet.                                                 |
+| [mattermost_flutter](https://github.com/phatdat-dev/mattermost_flutter) | Flutter SDK covering the whole Mattermost API + realtime WebSocket.                                                       |
 
 # 🌀 Skills
 
@@ -135,7 +131,7 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
     </a>
 </p>
 
-<details close> 
+<details close>
 <summary><h1>📊 GitHub Statistics 🚀💥</h1></summary>
 
 <table align="center">
@@ -143,7 +139,7 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
   <td width="50%" align="center">
     <img src="https://leetcard.jacoblin.cool/phatdat-dev?theme=dark&font=ABeeZee&ext=heatmap" />
     <br></br>
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=phatdat-dev&show_icons=true&theme=radical#gh-dark-mode-only" />
+    <img src="https://github-readme-stats.vercel.app/api?username=phatdat-dev&show_icons=true&theme=radical#gh-dark-mode-only" />
     <br></br>
     <img src="https://streak-stats.demolab.com/?user=phatdat-dev&theme=radical" />
   </td>
@@ -154,7 +150,7 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=phatdat-dev&theme=dark" alt="1999AZZAR :: Top Langs by commit" />
     <br></br>
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=phatdat-dev&theme=dark&utcOffset=7" />
-    
+
   </td>
 </tr>
 </table>
@@ -162,7 +158,7 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
 <p align="center">
     <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=phatdat-dev&theme=dark"/>
     <br></br>
-    <img style="width:100%" src="https://github-profile-trophy.vercel.app/?username=phatdat-dev&theme=juicyfresh&column=-1&margin-w=15" />
+    <img style="width:100%" src="https://github-trophies.vercel.app/?username=phatdat-dev&theme=juicyfresh&column=-1&margin-w=15" />
 </p>
 
 <p align="center">
@@ -173,7 +169,7 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
 
 </details>
 
-<!-- ![Taehyun's GitHub Contributor stats](https://github-contributor-stats.vercel.app/api?username=phatdat-dev) -->
+<!-- ![phatdat-dev GitHub Contributor stats](https://github-contributor-stats.vercel.app/api?username=phatdat-dev) -->
 
 <p align="center">
     <img src="https://komarev.com/ghpvc/?username=phatdat-dev&style=flat&color=green" />
@@ -181,6 +177,6 @@ fast badge https://github.com/alexandresanlim/Badges4-README.md-Profile
 
 <p align="center">
   <a href="https://profile-summary-for-github.com/user/phatdat-dev">
-    <i>"Never give up."</i>    
+    <i>"Never give up."</i>
   </a>
 </p>
